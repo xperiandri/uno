@@ -11,7 +11,7 @@ Set-PSDebug -Trace 1
 $external_docs = @{
     # use either commit, or branch name to use its latest commit
     "uno.wasm.bootstrap" = @{ ref="dce9bf4aab0d3c1ab3857cec3bb520f9167d3060" }  #latest main commit
-    "uno.themes"         = @{ ref="720cc899c5f4ae9526cbb6bf8b44c641dc40119a" }  #latest master commit
+    "uno.themes"         = @{ ref="f4012e9c8f51b1c70c6e55d7e24e39a6f45e7e34" }  #latest master commit
     "uno.toolkit.ui"     = @{ ref="cb5f0ff0e28609781d0e23b40c8877b7651423cc" }  #latest main commit
     "uno.check"          = @{ ref="cf44d4608f7f522b1a76a23f3f12d33f03e81248" }  #latest main commit
     "uno.xamlmerge.task" = @{ ref="081dcfa44b5ce24ac0948675e5ee6b781e2107bc" }  #latest main commit
