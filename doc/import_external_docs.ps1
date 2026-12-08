@@ -18,9 +18,9 @@ $external_docs = @{
     "figma-docs"         = @{ ref="842a2792282b88586a337381b2b3786e779973b4" }  #latest main commit
     "uno.resizetizer"    = @{ ref="3ed33f839c58ee6e9a6e4baeba88b94b6a2e2ab7" }  #latest main commit
     "uno.uitest"         = @{ ref="4bcad47dd5b979fdfd4f659b410fac475a256c8a" }  #latest master commit
-    "uno.extensions"     = @{ ref="60d3462ba62c5fd78887ce9c31ee477fd29996f9" }  #latest main commit
+    "uno.extensions"     = @{ ref="013e9c13d5900955d6dce2d1ec948dc5d6691616" }  #latest main commit
     "workshops"          = @{ ref="3515c29e03dea36cf2206d797d1bf9f8620370e3" }  #latest master commit
-    "uno.samples"        = @{ ref="14a81b438107f110f38c2291ea643106ea90ecc5" }  #latest master commit
+    "uno.samples"        = @{ ref="52361eae35f715da7377700fdbfb204e53252735" }  #latest master commit
     "uno.chefs"          = @{ ref="d3591606dae2e5f4892ab4872a8dd94c2fc9e211" }  #latest main commit
     "hd-docs"            = @{ ref="811e10bdbeb365ebf1c438306f280c5dae199cce"; dest="studio/Hot Design" } #latest main commit
     "studio-docs"        = @{ ref="154700c3dc4f46ac3f482f87f183f0dde068a68b" }  #latest main commit
