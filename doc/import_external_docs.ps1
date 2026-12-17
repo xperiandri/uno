@@ -21,7 +21,7 @@ $external_docs = @{
     "uno.extensions"     = @{ ref="cc64f4c1721e8cfb73c1e442202a6ec1cafd3d7c" }  #latest main commit
     "workshops"          = @{ ref="3515c29e03dea36cf2206d797d1bf9f8620370e3" }  #latest master commit
     "uno.samples"        = @{ ref="69c81d19d719189c0f2651ba762f0eaad1929b85" }  #latest master commit
-    "uno.chefs"          = @{ ref="4e476dfb64ba5b317135595a1f7a33cc60e0f057" }  #latest main commit
+    "uno.chefs"          = @{ ref="6e0e6b6dfb04afa1962e920146740cd619613837" }  #latest main commit
     "hd-docs"            = @{ ref="811e10bdbeb365ebf1c438306f280c5dae199cce"; dest="studio/Hot Design" } #latest main commit
     "studio-docs"        = @{ ref="154700c3dc4f46ac3f482f87f183f0dde068a68b" }  #latest main commit
 }
