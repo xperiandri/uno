@@ -16,7 +16,7 @@ $external_docs = @{
     "uno.check"          = @{ ref="f0f79ae8c58efe82eebb76daa22a693ba377a356" }  #latest main commit
     "uno.xamlmerge.task" = @{ ref="081dcfa44b5ce24ac0948675e5ee6b781e2107bc" }  #latest main commit
     "figma-docs"         = @{ ref="842a2792282b88586a337381b2b3786e779973b4" }  #latest main commit
-    "uno.resizetizer"    = @{ ref="3ed33f839c58ee6e9a6e4baeba88b94b6a2e2ab7" }  #latest main commit
+    "uno.resizetizer"    = @{ ref="6223a4da7059d021f06ce411e0f66e6230b97a6f" }  #latest main commit
     "uno.uitest"         = @{ ref="4bcad47dd5b979fdfd4f659b410fac475a256c8a" }  #latest master commit
     "uno.extensions"     = @{ ref="2e6ec24c71bd3d6345596b2dadf8f117a6e06bf2" }  #latest main commit
     "workshops"          = @{ ref="3515c29e03dea36cf2206d797d1bf9f8620370e3" }  #latest master commit
